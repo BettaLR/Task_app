@@ -1,0 +1,21 @@
+name: task_app
+description: A Flutter app for managing tasks using BLoC pattern.
+version: 1.0.0+1
+
+environment:
+  sdk: '>=2.19.0 <3.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  bloc: ^8.1.0
+  flutter_bloc: ^8.1.0
+  equatable: ^2.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
